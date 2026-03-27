@@ -1,0 +1,9 @@
+AIzaSyDXvsbPsv8Ye8v0AIgL9edwTda43vxKWvE
+front-end: html,css,Java Script and react js
+
+back-end: python 
+
+ .\.venv\Scripts\Activate.ps1       #venv actication need for this project 
+
+ cd frontend    npm run dev       
+ cd backend    python app.py

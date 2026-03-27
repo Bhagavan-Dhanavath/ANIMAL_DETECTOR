@@ -1,0 +1,8 @@
+flask
+flask-cors
+google-generativeai
+ultralytics
+opencv-python
+numpy
+requests
+python-dotenv
